@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [2.3.4] - 2026-11-30
+
+### Changed
+
+- Upgraded Axios to ^1.21.1 so follow-redirects cannot resolve below 1.16.2 (CVE-2026-116689).
+- Upgraded Vitest and @vitest/coverage-v8 to 5.1.2.
+
 ## [2.3.3] - 2026-11-06
 
 ### Changed
