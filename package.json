@@ -1,6 +1,6 @@
 {
     "name": "@jaseeey/request-manager",
-    "version": "2.3.4",
+    "version": "2.3.5",
     "description": "De-duplicate concurrent Axios HTTP requests so independent callers share one in-flight promise and response",
     "keywords": [
         "axios",
@@ -57,8 +57,8 @@
     },
     "devDependencies": {
         "@vitest/coverage-v8": "^5.1.2",
-        "axios": "^1.21.1",
-        "typescript": "^7.0.2",
+        "axios": "^1.22.0",
+        "typescript": "^7.1.2",
         "vitest": "^5.1.2"
     }
 }
