@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [2.3.5] - 2026-12-22
+
+### Changed
+
+- Upgraded Axios to ^1.22.0.
+- Upgraded TypeScript to 7.1.2.
+
 ## [2.3.4] - 2026-11-30
 
 ### Changed
